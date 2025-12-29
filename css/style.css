@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    background-color: rgb(199, 199, 199);
+}
+
+@font-face {
+    font-family: persian;
+    src: url(./font/Far_Diplomat.ttf);
+}
+
+* {
+    font-family: persian;
+}
+
+.nvbar {
+    background: #195f61;
+    background: linear-gradient(0deg, rgba(25, 95, 97, 1) 0%, rgba(41, 169, 171, 1) 100%);
+    color: black;
+    text-align: center;
+    padding: 0.7em;
+    font-size: xx-large;
+    text-shadow: -2px 2px 1px rgba(89, 88, 88, 0.649);
+}
+
+.menu {
+    background: #383838;
+    padding: 0.5em;
+    text-align: center;
+}
+
+.menu a {
+    display: inline-block;
+    color: black;
+    padding: 0.1em;
+    margin: 0 50px;
+    min-width: 140px;
+    background-color: rgb(161, 161, 161);
+    border: 3px solid rgba(89, 88, 88, 0.649);
+    text-shadow: -2px 1px 1px rgba(89, 88, 88, 0.649);
+    border-radius: 0.3em;
+    text-align: center;
+    text-decoration: none;
+    font-size: x-large;
+}
+
+.menu a:hover {
+    background-color: rgb(255, 255, 255);
+    color: black;
+    transform: scale(1.3);
+    transition: all 0.6s;
+}
+
+.menu ul {
+    display: none;
+    list-style:none;
+    font-size: large;
+}
+
+.menu  a:hover ul {
+    display: inline-block;
+    position: absolute;
+    width: 80px;
+    left: 0;
+    top: 0;
+    padding: 2em;
+}
+.menu a ul li:hover{
+    color: black;
+    font-weight:bold;
+}
+.main{
+    text-align: center;
+}
+.product{
+    display: inline-block;
+    border: 2px solid gray;
+    padding: 15px;
+    margin: 15px 20px;
+    width: 25%;
+    height: auto;
+}
