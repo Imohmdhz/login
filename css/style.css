@@ -31,6 +31,7 @@ body {
 }
 
 .menu a {
+    position: relative;
     display: inline-block;
     color: black;
     padding: 0.1em;
@@ -54,27 +55,35 @@ body {
 
 .menu ul {
     display: none;
-    list-style:none;
+    list-style: none;
     font-size: large;
 }
 
-.menu  a:hover ul {
+.menu a:hover ul {
     display: inline-block;
+    text-align: center;
     position: absolute;
     width: 80px;
-    left: 0;
-    top: 0;
-    padding: 2em;
-    color: whitesmoke;
+    height: fit-content;
+    left: 15px;
+    top: 27px;
+    padding: 1em;
+    color: black;
+    background-color: rgb(255, 255, 255);
+    border: 3px solid rgba(89, 88, 88, 0.649);
+    border-radius: 0.3em;
 }
-.menu a ul li:hover{
-    color: rgb(123, 185, 42);
-    font-weight:bold;
+
+.menu a ul li:hover {
+    color: black;
+    font-weight: bold;
 }
-.main{
+
+.main {
     text-align: center;
 }
-.product{
+
+.product {
     display: inline-block;
     border: 2px solid gray;
     padding: 15px;
@@ -82,6 +91,7 @@ body {
     width: 25%;
     height: auto;
 }
-.background{
+
+.background {
     overflow: hidden;
 }
