@@ -65,9 +65,10 @@ body {
     left: 0;
     top: 0;
     padding: 2em;
+    color: whitesmoke;
 }
 .menu a ul li:hover{
-    color: black;
+    color: rgb(123, 185, 42);
     font-weight:bold;
 }
 .main{
