@@ -26,13 +26,15 @@ body {
     background: #383838;
     padding: 0.5em;
     text-align: center;
+    position: sticky;
+    top: 0;
 }
 
 .menu a {
     display: inline-block;
     color: black;
     padding: 0.1em;
-    margin: 0 50px;
+    margin: 0 30px;
     min-width: 140px;
     background-color: rgb(161, 161, 161);
     border: 3px solid rgba(89, 88, 88, 0.649);
@@ -78,4 +80,7 @@ body {
     margin: 15px 20px;
     width: 25%;
     height: auto;
+}
+.background{
+    overflow: hidden;
 }

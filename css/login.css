@@ -84,6 +84,9 @@ body {
     font-weight: bold;
     cursor: help;
     display: inline-block;
+    text-decoration: none;
+    color: black;
+    margin-right: 1em;
 }
 
 .forgot:hover {
