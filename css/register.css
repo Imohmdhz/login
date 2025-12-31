@@ -2,6 +2,11 @@ body {
     margin: 0;
     /* background-color: rgb(48, 80, 81); */
     height: 100vh;
+    background-image: url(/img/Registerposter2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100%;
 }
 
 @font-face {
@@ -21,7 +26,7 @@ body {
     border-radius: 10px;
     box-shadow: 1px 1px 1px 1px rgb(88, 88, 88);
     text-align: center;
-    /* background-color: rgba(65, 65, 65, 0.2); */
+    background-color: rgba(65, 65, 65, 0.5);
     position: relative;
     top: 50%;
     right: 50%;
@@ -55,11 +60,14 @@ body {
 .register button:hover {
     background-color: rgb(80, 211, 93);
 }
+
 .register button a {
     text-decoration: none;
     font-size: large;
     color: black;
+    padding: 0 26px;
 }
-.register div button:last-child:hover{
+
+.register div button:last-child:hover {
     background-color: cornflowerblue;
 }
