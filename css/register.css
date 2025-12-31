@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    /* background-color: rgb(48, 80, 81); */
+    height: 100vh;
+}
+
+@font-face {
+    font-family: persian;
+    src: url(./font/Far_Diplomat.ttf);
+}
+
+* {
+    font-family: persian;
+    font-weight: bold;
+}
+
+.register {
+    display: inline-block;
+    padding: 3em;
+    border: 2px solid rgb(168, 168, 168);
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px rgb(88, 88, 88);
+    text-align: center;
+    /* background-color: rgba(65, 65, 65, 0.2); */
+    position: relative;
+    top: 50%;
+    right: 50%;
+    transform: translate(50%, 25%);
+}
+
+.register input {
+    display: block;
+    padding: 0.2em;
+    margin: 10px;
+    background-color: whitesmoke;
+    box-shadow: 2px 2px 4px rgb(110, 110, 110);
+    border-radius: 5px;
+}
+
+.register input:focus {
+    outline: none;
+    box-shadow: 1px 1px 10px rgb(12, 135, 212);
+}
+
+.register button {
+    padding: 0.2em;
+    margin-top: 20px;
+    min-width: 100%;
+    border-radius: 5px;
+    background-color: rgb(194, 194, 194);
+    box-shadow: 3px 3px 5px rgb(80, 80, 80);
+    font-size: large;
+}
+
+.register button:hover {
+    background-color: rgb(80, 211, 93);
+}
+.register button a {
+    text-decoration: none;
+    font-size: large;
+    color: black;
+}
+.register div button:last-child:hover{
+    background-color: cornflowerblue;
+}
